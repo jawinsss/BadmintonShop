@@ -21,11 +21,11 @@
                             <table class="table table-borderless table-shopping-cart mb-0">
                                 <thead class="text-muted bg-light">
                                     <tr class="small text-uppercase">
-                                        <th scope="col" width="120">Sản phẩm</th>
-                                        <th scope="col" width="300">Tên</th>
-                                        <th scope="col" width="120">Số lượng</th>
-                                        <th scope="col" width="120">Giá</th>
-                                        <th scope="col" class="text-right" width="50">Xóa</th>
+                                        <th scope="col" width="120">Sản phẩm </th>
+                                        <th scope="col" width="300">Tên </th>
+                                        <th scope="col" width="120">Số lượng </th>
+                                        <th scope="col" width="120">Giá </th>
+                                        <th scope="col" class="text-right" width="50">Xóa </th>
                                     </tr>
                                 </thead>
                                 <tbody>
